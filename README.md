@@ -1,0 +1,2 @@
+# Polyconvex-PANNs-for-hyperelasticity-and-BCC-lattice-homogenization
+Implementing Physics-Augmented Neural Network (PANN) and Input-Convex Neural Network (ICNN) in JAX/Equinox for hyperelastic constitutive modeling and BCC lattice homogenization, featuring invariant-based and deformation-gradient-based models, Sobolev training on strain energy and PK1 stress, physical consistency checks, and SO(3) data augmentation.
